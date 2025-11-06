@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { User, Package, MapPin, LogOut } from 'lucide-react';
 import { Button } from '../components/ui/button';
-import { toast } from '../components/ui/use-toast';
+import { toast } from '../hooks/use-toast';
 
 const Profile = () => {
   const navigate = useNavigate();
