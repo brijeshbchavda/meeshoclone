@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { products } from '../mockData';
 import { Star, Share2, Heart, ShoppingCart, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '../components/ui/button';
-import { toast } from '../components/ui/use-toast';
+import { toast } from '../hooks/use-toast';
 import ProductCard from '../components/ProductCard';
 
 const ProductDetail = () => {
