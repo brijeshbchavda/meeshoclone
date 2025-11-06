@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Star, Share2 } from 'lucide-react';
 import { Button } from './ui/button';
-import { toast } from './ui/use-toast';
+import { toast } from '../hooks/use-toast';
 
 const ProductCard = ({ product }) => {
   const handleShare = (e) => {
