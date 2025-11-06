@@ -100,7 +100,7 @@ const Checkout = () => {
 
     toast({
       title: "Order Placed Successfully!",
-      description: `Order #${order.id} has been placed.",
+      description: `Order #${order.id} has been placed.`,
     });
 
     navigate('/profile?tab=orders');
